@@ -12,11 +12,11 @@
 <h2>Sobre mí 😃</h2>
 <p align="left">
 
-🎓 TÉCNICO SUPERIOR EN DESARROLLO DE APLICACIONES MULTIPLATAFORMA — actualmente cursando Realización de Proyectos Audiovisuales
+🎓 TÉCNICO SUPERIOR EN DESARROLLO DE APLICACIONES MULTIPLATAFORMA — Atualmente buscando empleo mientras programo mis propias apps/juegos y creo contenido en vídeo, tanto para mi marca personal como para clientes.
 
 🎥 CREADOR DE CONTENIDO en YouTube (@joanferreyt), donde comparto autosuperación y desarrollo personal con el mismo enfoque analítico que uso programando
 
-💻 desarrollo de software: apps móviles, backends, automatización de procesos con Odoo
+💻 Desarrollo de software: apps móviles (Flutter), backends (Spring Boot), videojuegos (Unity), automatización de procesos (Python, Odoo) y despliegue en AWS
 
 📝 roles: desarrollador... editor de vídeo... creador de contenido... y pronto realizador audiovisual
 
@@ -147,12 +147,6 @@
 </table>
 </p>
 <br>
-
-<h2 align="center">YouTube ▶️</h2>
-<p align="center">
-  <img src="https://img.shields.io/youtube/channel/subscribers/UCvOVP1wvFGdMV5_UGncsbGw?style=for-the-badge&logo=youtube&label=Suscriptores&color=FF0000" alt="Suscriptores" />
-  <img src="https://img.shields.io/youtube/channel/views/UCvOVP1wvFGdMV5_UGncsbGw?style=for-the-badge&logo=youtube&label=Visualizaciones&color=FF0000" alt="Visualizaciones" />
-</p>
 
 <p align="center">
 <sub>Desarrollo con propósito, contenido con intención.</sub>
