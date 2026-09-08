@@ -13,7 +13,7 @@
 
 💻 Desarrollo de software: apps móviles (Flutter), backends (Spring Boot), videojuegos (Unity), automatización de procesos (Python, Odoo) y despliegue en AWS
 
-🎬 Además, edito y produzco vídeo (Premiere Pro, DaVinci Resolve) — próximamente cursando un Grado Superior en Producción Audiovisual
+🎬 Además, edito y produzco vídeo (CapCut, DaVinci Resolve) — próximamente cursando un Grado Superior en Producción Audiovisual
 
 📫 Contacto: **[joanferrecontact@gmail.com](mailto:joanferrecontact@gmail.com)**
 
