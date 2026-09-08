@@ -1,9 +1,6 @@
 <h1 align="center">Hola 👋 soy Joan / joanferreyt </h1>
 
 <p align="center">
-  <a href="https://www.youtube.com/@joanferreyt" target="blank"><img align="center" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="@joanferreyt" /></a>
-  <a href="https://www.tiktok.com/@joanferree" target="blank"><img align="center" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="@joanferree" /></a>
-  <a href="https://www.instagram.com/joanferreyt/" target="blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="@joanferreyt" /></a>
   <a href="https://www.linkedin.com/in/joan-ferre-vano" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="joan-ferre-vano" /></a>
   <a href="https://joanferrevano.github.io/joanferre/" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
@@ -12,13 +9,11 @@
 <h2>Sobre mí 😃</h2>
 <p align="left">
 
-🎓 TÉCNICO SUPERIOR EN DESARROLLO DE APLICACIONES MULTIPLATAFORMA — Atualmente buscando empleo mientras programo mis propias apps/juegos y creo contenido en vídeo, tanto para mi marca personal como para clientes.
-
-🎥 CREADOR DE CONTENIDO en YouTube (@joanferreyt), donde comparto autosuperación y desarrollo personal con el mismo enfoque analítico que uso programando
+🎓 TÉCNICO SUPERIOR EN DESARROLLO DE APLICACIONES MULTIPLATAFORMA — Actualmente en búsqueda de empleo mientras desarrollo apps y juegos por mi cuenta.
 
 💻 Desarrollo de software: apps móviles (Flutter), backends (Spring Boot), videojuegos (Unity), automatización de procesos (Python, Odoo) y despliegue en AWS
 
-📝 roles: desarrollador... editor de vídeo... creador de contenido... y pronto realizador audiovisual
+🎬 Además, edito y produzco vídeo (Premiere Pro, DaVinci Resolve) — próximamente cursando un Grado Superior en Producción Audiovisual
 
 📫 Contacto: **[joanferrecontact@gmail.com](mailto:joanferrecontact@gmail.com)**
 
@@ -28,7 +23,7 @@
 <h2>Tecnologías conocidas 👨🏻‍💻</h2>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,flutter,dart,java,spring,cs,unity,py,html,css,json,js,git,github,gitlab,aws,figma,vscode,visualstudio,idea,qt,bash,linux,mint,ubuntu,windows,mysql,mongodb,postgres,postman,md,notion,discord,linkedin,gmail,instagram,twitter&perline=11" />
+    <img src="https://skillicons.dev/icons?i=androidstudio,flutter,dart,java,spring,cs,unity,py,html,css,json,js,git,github,gitlab,aws,figma,vscode,visualstudio,idea,qt,bash,linux,mint,ubuntu,windows,mysql,mongodb,postgres,postman,md,notion,discord,linkedin,gmail&perline=11" />
   </a>
 </p>
 
@@ -91,47 +86,6 @@
 </div>
 <br clear="left"/>
 <br><br>
-
-<div id="videos">
-<h2>Proyectos de vídeo 🎬</h2>
-
-<table align="left">
-<tr border="none">
-  <td width="33%" align="center">
-    <p align="center">
-      <a href="https://youtu.be/q6UhOkNtAzQ" title="Ver vídeo">
-        <img align="center" width="100%" src="https://img.youtube.com/vi/q6UhOkNtAzQ/hqdefault.jpg" alt="VIDEO" />
-      </a>
-    </p>
-    <p align="center">
-      <a href="https://youtu.be/q6UhOkNtAzQ" target="blank"><img align="center" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="@joanferreyt" /></a>
-    </p>
-  </td>
-  <td width="33%" align="center">
-    <p align="center">
-      <a href="https://youtu.be/91ZBy8ZPSG0" title="Ver vídeo">
-        <img align="center" width="100%" src="https://img.youtube.com/vi/91ZBy8ZPSG0/hqdefault.jpg" alt="VIDEO" />
-      </a>
-    </p>
-    <p align="center">
-      <a href="https://youtu.be/91ZBy8ZPSG0" target="blank"><img align="center" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="@joanferreyt" /></a>
-    </p>
-  </td>
-  <td width="33%" align="center">
-    <p align="center">
-      <a href="https://www.tiktok.com/@joanferree/video/7514642865578855702" title="Ver vídeo">
-        <img align="center" width="100%" src="https://img.shields.io/badge/▶️_Ver_clip-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="VIDEO" />
-      </a>
-    </p>
-    <p align="center">
-      <a href="https://www.tiktok.com/@joanferree/video/7514642865578855702" target="blank"><img align="center" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="@joanferree" /></a>
-    </p>
-  </td>
-</tr>
-</table>
-</div>
-<br clear="left"/>
-<br><br><br>
 
 <h2 align="center">GitHub :octocat:</h2>
 <p align="center">
