@@ -1,0 +1,56 @@
+name: Serpiente de contribuciones
+
+on:
+  schedule:
+    - cron: '47 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions: {}
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#A94A2A&color_dots=#F1ECE4,#DDD5C8,#B8AFA3,#8A8176,#24201C
+            dist/snake-dark.svg?color_snake=#E08A66&color_dots=#231F1B,#3A342E,#5E564D,#B8AFA3,#F1ECE4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snake
+          path: dist
+
+  publicar:
+    needs: generar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: snake
+          path: dist
+      - name: Publicar en la rama output
+        working-directory: dist
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snake-light.svg snake-dark.svg
+          git commit -qm "chore: actualiza la serpiente de contribuciones"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

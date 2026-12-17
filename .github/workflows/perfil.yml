@@ -1,0 +1,43 @@
+name: Actualizar perfil
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generar estadísticas y último edit
+        id: generar
+        continue-on-error: true
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./.github/scripts/update-profile.ps1
+
+      - name: Guardar solo si ha cambiado
+        run: |
+          git add assets/stats-light.svg assets/stats-dark.svg README.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: actualiza estadísticas y último edit"
+            git push
+          fi
+
+      - name: Avisar si algo ha fallado
+        if: steps.generar.outcome == 'failure'
+        run: exit 1
