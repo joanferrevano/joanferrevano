@@ -77,6 +77,7 @@
   <sub><a href="https://joanferrevano.github.io/video.html">Ver todas las piezas</a></sub>
 </p>
 <!-- ULTIMO-EDIT:END -->
+<p align="center"><sub>Se actualiza solo con <a href="https://github.com/joanferrevano/joanferrevano/blob/main/.github/workflows/perfil.yml">GitHub Actions</a> a partir de mi portfolio.</sub></p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-github-dark.svg" /><img src="assets/title-github-light.svg" width="100%" alt="En GitHub" /></picture></h2>
 
